@@ -1,7 +1,0 @@
-{
-  "version": "0.9.91",
-  "zip": "app-0.9.91.zip",
-  "sha256": "0331daebe4418dc14b44ad465c918d85fe615aa4aa126e742d1e8c27b74b4c7d",
-  "notas": "Sincronizacion automatica (solo delta); se quita la subida total (ya no truena ni agota la cuota); bajada ligera por sync_log.",
-  "fecha": "2026-11-28T04:17:24.741Z"
-}
