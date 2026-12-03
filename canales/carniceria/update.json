@@ -1,7 +1,0 @@
-{
-  "version": "0.9.119",
-  "zip": "app-0.9.119.zip",
-  "sha256": "58d9aff0ac8a36332f78c8c04898aeb1f3b2e40c7e4eb270dfab4cd350d9d730",
-  "notas": "Limpieza unica desde la nube (con respaldo; conserva config y clientes casa); nunca se reenvia la base completa (ni sin cache); se quita Configuracion; boton Actualizar en el menu. Creditos: lo eliminado en una PC ya no reaparece en la otra, abonos simultaneos no se pisan, pendiente por nota cuadra con el saldo, revertir abonos a proveedor regresa la deuda. Actualizador: nunca retrocede de version y si algo falla se queda la version anterior. Basculas se reconectan solas. Facturacion se oculta mientras no tenga datos fiscales. Se quita el abono de $28,000 del 24/11 de MOISES LUJAN (cuenta vieja).",
-  "fecha": "2026-12-01T17:36:53.731Z"
-}
